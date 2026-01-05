@@ -1,0 +1,13 @@
+tracker_type: bytetrack # tracker type, ['botsort', 'bytetrack']
+track_high_thresh: 0.5  # threshold for the first association
+track_low_thresh: 0.1   # threshold for the second association
+new_track_thresh: 0.6   # threshold for init new track if the detection does not match any tracks
+track_buffer: 60        # Số frame giữ ID khi bị mất dấu (Bạn có thể tăng giảm tùy ý)
+match_thresh: 0.8       # threshold for matching tracks
+
+# --- CÁC THAM SỐ CÒN THIẾU GÂY LỖI ---
+fuse_score: True        # Có sử dụng điểm số tin cậy để tính toán không (Bắt buộc True)
+gmc_method: sparseOptFlow # Phương pháp bù chuyển động (Global Motion Compensation)
+proximity_thresh: 0.5
+appearance_thresh: 0.25
+with_reid: False
